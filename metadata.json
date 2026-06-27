@@ -1,0 +1,8 @@
+{
+  "name": "Solar System Wallpaper Maker",
+  "description": "A live dynamic real-time solar system wallpaper configurator and generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
